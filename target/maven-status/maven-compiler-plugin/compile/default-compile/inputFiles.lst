@@ -1,0 +1,6 @@
+/home/usuario/proyectos/springboot-kafka-earthquakes/src/main/java/com/example/eqkafka/EarthquakeKafkaApplication.java
+/home/usuario/proyectos/springboot-kafka-earthquakes/src/main/java/com/example/eqkafka/config/KafkaConfig.java
+/home/usuario/proyectos/springboot-kafka-earthquakes/src/main/java/com/example/eqkafka/kafka/ConsumerListener.java
+/home/usuario/proyectos/springboot-kafka-earthquakes/src/main/java/com/example/eqkafka/kafka/ProducerService.java
+/home/usuario/proyectos/springboot-kafka-earthquakes/src/main/java/com/example/eqkafka/model/UsgsModels.java
+/home/usuario/proyectos/springboot-kafka-earthquakes/src/main/java/com/example/eqkafka/service/UsgsFetchService.java

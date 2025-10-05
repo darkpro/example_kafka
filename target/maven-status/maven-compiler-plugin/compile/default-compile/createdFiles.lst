@@ -1,0 +1,10 @@
+com/example/eqkafka/model/UsgsModels$FeatureCollection.class
+com/example/eqkafka/EarthquakeKafkaApplication.class
+com/example/eqkafka/model/UsgsModels$Feature.class
+com/example/eqkafka/service/UsgsFetchService.class
+com/example/eqkafka/kafka/ConsumerListener.class
+com/example/eqkafka/kafka/ProducerService.class
+com/example/eqkafka/service/UsgsFetchService$SimplifiedEq.class
+com/example/eqkafka/model/UsgsModels$Properties.class
+com/example/eqkafka/config/KafkaConfig.class
+com/example/eqkafka/model/UsgsModels.class

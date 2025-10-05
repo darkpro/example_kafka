@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: springboot-kafka-earthquakes
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: earthquakes-consumer-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+
+app:
+  usgs:
+    url: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson
+  kafka:
+    topic: earthquakes
+  fetch:
+    interval-ms: 60000   # cada 60s
